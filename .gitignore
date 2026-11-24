@@ -20,3 +20,9 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local handoff notes (not for the public repo)
+SESSION_SUMMARY.md
+
+# Personal learning notes (not for the public repo)
+LEARNING.md
