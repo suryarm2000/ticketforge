@@ -63,7 +63,8 @@ cd backend
 python -m venv .venv
 .venv\Scripts\activate        # Windows
 # source .venv/bin/activate   # macOS / Linux
-pip install fastapi "uvicorn[standard]" pytest httpx
+pip install -r requirements.txt
+copy .env.example .env           # then put your database password in .env
 ```
 
 Run the API:
